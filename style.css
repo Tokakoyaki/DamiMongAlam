@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:serif;
+}
+
+.box {
+    background: rgba(255, 255, 255, 0.2); /* 50% white */
+    padding: 30px 40px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #ff4d6d;
+    margin: 20px 0;
+    text-shadow: 3px 3px 8px rgba(158, 47, 81, 0.6);
+}
+
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 20px;
+    background: white;
+    color: #ff4d6d;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffe6ec;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.fade {
+    opacity: 0; /* START invisible */
+    animation: fadeIn 1.5s ease forwards;
+}

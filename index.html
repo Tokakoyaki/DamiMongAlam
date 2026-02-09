@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>Happy Valentine's Day</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: pink;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: cursive;
+        }
+
+        h1 {
+            color: white;
+            font-size: 3rem;
+            margin-bottom: 20px;
+            
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            background: white;
+            color: #ff4d6d;
+        }
+
+        button:hover {
+            background: #ffe6ec;
+        }
+
+        /* Floating Hearts */
+        .heart {
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            background: #ff4d6d;
+            transform: rotate(45deg);
+            animation: float 6s linear infinite;
+            opacity: 0.8;
+        }
+
+        .heart::before,
+        .heart::after {
+            content: "";
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            background: #ff4d6d;
+            border-radius: 50%;
+        }
+
+        .heart::before {
+            top: -7.5px;
+            left: 0;
+        }
+
+        .heart::after {
+            left: -7.5px;
+            top: 0;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(45deg);
+                opacity: 0;
+            }
+            100% {
+                transform: translateY(-10vh) rotate(45deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+   <div class="box fade">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGJ4b2g0em9jMmFjNndiYnBwMmxhd3F2eDY3NGliZTFocGM1bWp1MCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/EGNi09y1CXeyA/giphy.gif" width="300">
+    <h1>Happy Valentines!</h1>
+    <button onclick="location.href='page2.html'">Oh tapos?</button>
+</div>
+</body>
+</html>

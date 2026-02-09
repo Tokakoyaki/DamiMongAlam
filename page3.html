@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="stylesheet" href="style3.css"
+    <meta charset="UTF-8">
+    <title>Page 3</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: #ffb6c1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: cursive;
+            text-align: center;
+        }
+
+        h1 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        /* Hide the checkbox */
+        #toggle {
+            display: none;
+        }
+
+        /* Style buttons */
+        .btn {
+            padding: 12px 24px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            background: white;
+            color: black;
+            margin: 10px;
+            transition: background 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #ffe6ec;
+        }
+
+        /* Error message and YES button hidden by default */
+        .error, #yesBtn {
+            display: none;
+            margin-top: 20px;
+            font-size: 1.2rem;
+            color: palevioletred;
+        }
+
+        /* When checkbox is checked, show error and YES button */
+        #toggle:checked ~ .error {
+            display: block;
+        }
+
+        #toggle:checked ~ #yesBtn {
+            display: inline-block;
+        }
+
+    </style>
+</head>
+<body>
+    <img class="fade-in" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmJodng4N2d6cW9uZjNtcGdvZGRwdnJ6dGk0eDNxcmcxYnkwbWdwayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/cJHAJn3dPZlpTFjDV0/giphy.gif" alt="envelope gift" width="300">
+   <h1 class="fade-in">Wanna read this letter I wrote?</h1>
+
+    <!-- Hidden checkbox -->
+    <input type="checkbox" id="toggle">
+
+    <!-- Not really button triggers the checkbox -->
+    <label for="toggle" class="btn fade-in">Not really..</label>
+
+    <!-- Error message -->
+   <div class="error">❌ Haha, nice try… pero ang sagot lang dito is ‘Yes’</div>
+
+    <!-- YES button --> 
+     <a href="page4.html" id="yesBtn" class="btn">okay fine.</a>
+
+</body>
+</html>
